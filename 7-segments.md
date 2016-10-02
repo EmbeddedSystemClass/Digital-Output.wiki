@@ -1,6 +1,6 @@
 # การใช้งาน 7 Segments ร่วมกับ microcontroller
 
-![7 segment](https://github.com/EmbeddedSystemClass/Digital-Output/blob/master/7_segment_display_labeled.png?raw=true)
+![7 segment](https://github.com/EmbeddedSystemClass/Digital-Output/blob/master/imgs/7_segment_display_labeled.png?raw=true)
 
 ## แผนผังคลาส
 
